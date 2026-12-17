@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プライバシーポリシー | AdManager</title>
+  <style>
+    body {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: clamp(2rem, 7vw, 4rem) 1.25rem;
+      background: #fff;
+      color: #23364d;
+      font-family: system-ui, "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+      line-height: 1.85;
+      overflow-wrap: anywhere;
+    }
+    h1, h2 { color: #1f3a5f; line-height: 1.5; }
+    h1 { margin: 0.5rem 0 0; font-size: clamp(1.4rem, 5vw, 2rem); }
+    h2 { margin: 2rem 0 0.5rem; font-size: 1.2rem; }
+    p, ul { margin: 0.75rem 0 0; }
+    ul { padding-left: 1.4rem; }
+    li + li { margin-top: 0.5rem; }
+    code { font-size: 0.95em; }
+    a { color: #14558c; text-underline-offset: 0.2em; }
+    nav { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid #d5dfe9; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="index.html">AdManager</a>
+      <h1>プライバシーポリシー</h1>
+    </header>
+
+    <h2>1 運営者</h2>
+    <p>AdManagerの運営者は、Uria-Get（屋号）山口大輔です。日本で個人事業主として、企業のウェブ広告の運用を支援しています。</p>
+    <p>AdManagerは運営者だけが使用する業務用ツールです。一般には提供していません。支援先企業の方はログインしません。</p>
+
+    <h2>2 取得する情報</h2>
+    <p>AdManagerは、Google アカウントの所有者の同意を得て、次の情報を読み取ります。</p>
+    <ul>
+      <li>Google Analytics（GA4）のレポート（<code>analytics.readonly</code>）</li>
+      <li>Google Search Console の検索パフォーマンス（<code>webmasters.readonly</code>）</li>
+      <li>Google 広告（Google Ads）のレポート（<code>adwords</code>）</li>
+      <li>支援先企業がこの目的で共有する Google スプレッドシート（Google Sheets）の入力用・数値管理用シート（<code>spreadsheets.readonly</code>）</li>
+    </ul>
+    <p>Google 広告の <code>adwords</code> 権限は、レポートの読み取りにだけ使用します。上記の権限で広告、設定、シートを変更することはありません。</p>
+
+    <h2>3 利用の目的</h2>
+    <p>運営者は、ウェブ広告とサイト解析の数値を一画面にまとめ、支援先企業に広告運用の改善を提案するために利用します。</p>
+    <p>取得したデータを広告配信に利用することはありません。また、Google のユーザーデータを汎用の AI・機械学習モデルの学習に利用することもありません。</p>
+
+    <h2>4 第三者への提供</h2>
+    <p>取得したデータを販売しません。法令により義務付けられた場合を除き、第三者に提供しません。</p>
+    <p>ただし、改善の提案の文面を作るために、数値を AI のサービス（Anthropic 社の Claude API）に送ることがあります。送った数値は、そのサービスの AI の学習には使われません。</p>
+
+    <h2>5 保管と削除</h2>
+    <p>読み取った数値は、Google Cloud の東京リージョン（asia-northeast1）にあるデータベースに保管します。ログイン用のトークンは Google Cloud Secret Manager に保管します。どちらにも運営者だけがアクセスできます。</p>
+    <p>データは支援先企業との契約が続く間、保管します。契約の終了または削除のご依頼から30日以内に削除します。削除のご依頼は、下記のお問い合わせ先にお送りください。</p>
+
+    <h2>6 アクセスの取り消し</h2>
+    <p>Google アカウントの所有者は、<a href="https://myaccount.google.com/permissions">Google アカウントの権限管理ページ</a>で、いつでも AdManager のアクセス権を取り消せます。</p>
+
+    <h2>7 Google API の利用について（Limited Use）</h2>
+    <p>AdManagerは、Google API から受け取った情報の利用および転送にあたり、利用制限（Limited Use）の要件を含む<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータに関するポリシー</a>を遵守します。</p>
+    <p lang="en">AdManager's use and transfer of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+
+    <h2>8 お問い合わせ</h2>
+    <p>Google の同意画面に表示されるサポート用のメールアドレスまでご連絡ください。</p>
+
+    <h2>9 制定日</h2>
+    <p><time datetime="2026-12-16">2026年12月16日</time></p>
+  </main>
+  <nav>
+    <a href="index.html">AdManagerのホームに戻る</a>
+  </nav>
+</body>
+</html>
